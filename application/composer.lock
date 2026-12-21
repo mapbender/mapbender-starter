@@ -1649,16 +1649,16 @@
         },
         {
             "name": "mapbender/mapbender",
-            "version": "v5.0.3",
+            "version": "v5.0.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/mapbender/mapbender.git",
-                "reference": "574f2244f85e3a4aa534c656c85dccd32a285d43"
+                "reference": "930a233d8578ca106c79c85aee3dcf143544b34a"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/mapbender/mapbender/zipball/574f2244f85e3a4aa534c656c85dccd32a285d43",
-                "reference": "574f2244f85e3a4aa534c656c85dccd32a285d43",
+                "url": "https://api.github.com/repos/mapbender/mapbender/zipball/930a233d8578ca106c79c85aee3dcf143544b34a",
+                "reference": "930a233d8578ca106c79c85aee3dcf143544b34a",
                 "shasum": ""
             },
             "require": {
@@ -1758,10 +1758,10 @@
             ],
             "support": {
                 "issues": "https://github.com/mapbender/mapbender/issues",
-                "source": "https://github.com/mapbender/mapbender/tree/v5.0.3"
+                "source": "https://github.com/mapbender/mapbender/tree/v5.0.4"
             },
-            "time": "2026-12-18T13:12:05+00:00",
-            "published-time": "2026-12-18T13:12:36+00:00"
+            "time": "2026-12-21T14:36:11+00:00",
+            "published-time": "2026-12-21T14:36:50+00:00"
         },
         {
             "name": "mapbender/mapbender-icons",
@@ -8931,16 +8931,16 @@
         },
         {
             "name": "twig/extra-bundle",
-            "version": "v3.31.0",
+            "version": "v3.32.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/twigphp/twig-extra-bundle.git",
-                "reference": "c97881570a39593c7aa78bdd6b5e9838fb081fbf"
+                "reference": "6e062c19896ef8f4976e0bce5e3fc052ca7d7590"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/twigphp/twig-extra-bundle/zipball/c97881570a39593c7aa78bdd6b5e9838fb081fbf",
-                "reference": "c97881570a39593c7aa78bdd6b5e9838fb081fbf",
+                "url": "https://api.github.com/repos/twigphp/twig-extra-bundle/zipball/6e062c19896ef8f4976e0bce5e3fc052ca7d7590",
+                "reference": "6e062c19896ef8f4976e0bce5e3fc052ca7d7590",
                 "shasum": ""
             },
             "require": {
@@ -8953,6 +8953,7 @@
                 "league/commonmark": "^2.7",
                 "symfony/phpunit-bridge": "^7.4|^8.0",
                 "twig/cache-extra": "^3.0",
+                "twig/clock-extra": "^3.0",
                 "twig/cssinliner-extra": "^3.0",
                 "twig/html-extra": "^3.0",
                 "twig/inky-extra": "^3.0",
@@ -8989,7 +8990,7 @@
                 "twig"
             ],
             "support": {
-                "source": "https://github.com/twigphp/twig-extra-bundle/tree/v3.31.0"
+                "source": "https://github.com/twigphp/twig-extra-bundle/tree/v3.32.0"
             },
             "funding": [
                 {
@@ -9001,21 +9002,21 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-23T11:36:10+00:00",
-            "published-time": "2026-11-23T16:31:50+00:00"
+            "time": "2026-12-18T00:12:37+00:00",
+            "published-time": "2026-12-19T18:44:08+00:00"
         },
         {
             "name": "twig/intl-extra",
-            "version": "v3.31.0",
+            "version": "v3.32.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/twigphp/intl-extra.git",
-                "reference": "dd065c6d2ae1b63c5b88ebd2c23b98e1cd6a201a"
+                "reference": "a89c97f89676265df74a1a2ed83acac942a8af24"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/twigphp/intl-extra/zipball/dd065c6d2ae1b63c5b88ebd2c23b98e1cd6a201a",
-                "reference": "dd065c6d2ae1b63c5b88ebd2c23b98e1cd6a201a",
+                "url": "https://api.github.com/repos/twigphp/intl-extra/zipball/a89c97f89676265df74a1a2ed83acac942a8af24",
+                "reference": "a89c97f89676265df74a1a2ed83acac942a8af24",
                 "shasum": ""
             },
             "require": {
@@ -9054,7 +9055,7 @@
                 "twig"
             ],
             "support": {
-                "source": "https://github.com/twigphp/intl-extra/tree/v3.31.0"
+                "source": "https://github.com/twigphp/intl-extra/tree/v3.32.0"
             },
             "funding": [
                 {
@@ -9066,21 +9067,21 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-23T16:18:07+00:00",
-            "published-time": "2026-11-23T16:31:52+00:00"
+            "time": "2026-12-19T18:42:50+00:00",
+            "published-time": "2026-12-19T18:44:06+00:00"
         },
         {
             "name": "twig/twig",
-            "version": "v3.31.1",
+            "version": "v3.32.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/twigphp/Twig.git",
-                "reference": "6f6ec372231b53d1d564567a78beb8844cafa132"
+                "reference": "8e37d923b298a6a82023b741ec49db46bf443689"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/twigphp/Twig/zipball/6f6ec372231b53d1d564567a78beb8844cafa132",
-                "reference": "6f6ec372231b53d1d564567a78beb8844cafa132",
+                "url": "https://api.github.com/repos/twigphp/Twig/zipball/8e37d923b298a6a82023b741ec49db46bf443689",
+                "reference": "8e37d923b298a6a82023b741ec49db46bf443689",
                 "shasum": ""
             },
             "require": {
@@ -9135,7 +9136,7 @@
             ],
             "support": {
                 "issues": "https://github.com/twigphp/Twig/issues",
-                "source": "https://github.com/twigphp/Twig/tree/v3.31.1"
+                "source": "https://github.com/twigphp/Twig/tree/v3.32.1"
             },
             "funding": [
                 {
@@ -9147,8 +9148,8 @@
                     "type": "tidelift"
                 }
             ],
-            "time": "2026-11-24T12:48:40+00:00",
-            "published-time": "2026-11-24T12:48:53+00:00"
+            "time": "2026-12-21T07:59:46+00:00",
+            "published-time": "2026-12-21T08:00:16+00:00"
         },
         {
             "name": "webmozart/assert",
@@ -11179,16 +11180,16 @@
         },
         {
             "name": "staabm/side-effects-detector",
-            "version": "1.0.5",
+            "version": "1.0.6",
             "source": {
                 "type": "git",
                 "url": "https://github.com/staabm/side-effects-detector.git",
-                "reference": "d8334211a140ce329c13726d4a715adbddd0a163"
+                "reference": "8436dff88fffa0ad10c9cb00adc79d2ce258032f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/staabm/side-effects-detector/zipball/d8334211a140ce329c13726d4a715adbddd0a163",
-                "reference": "d8334211a140ce329c13726d4a715adbddd0a163",
+                "url": "https://api.github.com/repos/staabm/side-effects-detector/zipball/8436dff88fffa0ad10c9cb00adc79d2ce258032f",
+                "reference": "8436dff88fffa0ad10c9cb00adc79d2ce258032f",
                 "shasum": ""
             },
             "require": {
@@ -11197,11 +11198,10 @@
             },
             "require-dev": {
                 "phpstan/extension-installer": "^1.4.3",
-                "phpstan/phpstan": "^1.12.6",
+                "phpstan/phpstan": "^2",
                 "phpunit/phpunit": "^9.6.21",
-                "symfony/var-dumper": "^5.4.43",
-                "tomasvotruba/type-coverage": "1.0.0",
-                "tomasvotruba/unused-public": "1.0.0"
+                "symfony/var-dumper": "^5.4.43|| ^6.0 || ^7.0 || ^8.0",
+                "tomasvotruba/unused-public": "^2"
             },
             "type": "library",
             "autoload": {
@@ -11219,7 +11219,7 @@
             ],
             "support": {
                 "issues": "https://github.com/staabm/side-effects-detector/issues",
-                "source": "https://github.com/staabm/side-effects-detector/tree/1.0.5"
+                "source": "https://github.com/staabm/side-effects-detector/tree/1.0.6"
             },
             "funding": [
                 {
@@ -11227,8 +11227,8 @@
                     "type": "github"
                 }
             ],
-            "time": "2024-10-20T05:08:20+00:00",
-            "published-time": "2024-10-20T05:09:39+00:00"
+            "time": "2026-12-21T06:49:43+00:00",
+            "published-time": "2026-12-21T06:50:45+00:00"
         },
         {
             "name": "symfony/browser-kit",

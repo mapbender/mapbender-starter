@@ -1,6 +1,10 @@
+## v5.0.4
+- Update mapbender/mapbender to [v5.0.4](https://github.com/mapbender/mapbender/blob/v5.0.4/CHANGELOG.md).
+
 ## v5.0.3
 - Security: Update third-party dependencies (e.g. Symfony)
 - Update bundled composer to version 2.11
+- Update mapbender/digitizer to [3.0.1](https://github.com/mapbender/mapbender-digitizer/blob/3.0.1/CHANGELOG.md).
 - Update mapbender/mapbender to [v5.0.3](https://github.com/mapbender/mapbender/blob/v5.0.3/CHANGELOG.md).
 
 ## v5.0.2
